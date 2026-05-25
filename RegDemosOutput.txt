@@ -1,0 +1,3 @@
+Provide the location of the csv file to be processed (registration.csv): registration.csv
+Provide the location for the output(/Users/lorencesacco/Desktop/SCHOOL/FinalProjectLab/Output/output.txt): /Users/lorencesacco/Desktop/SCHOOL/FinalProjectLab/Output/output.txt
+The output file can be found at: /Users/lorencesacco/Desktop/SCHOOL/FinalProjectLab/Output/output.txt
